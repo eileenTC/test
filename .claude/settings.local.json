@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(brew list *)",
+      "Bash(brew install *)",
+      "Bash(sudo chown -R eileenmurphy /usr/local/Homebrew)",
+      "Bash(python3 -c \"import pypdf; r = pypdf.PdfReader\\('/Users/eileenmurphy/ClaudeTCwork/What We\\\\\\\\'re For.pdf'\\); [print\\(p.extract_text\\(\\)\\) for p in r.pages]\")",
+      "Bash(python3 -c \"import PyPDF2; r = PyPDF2.PdfReader\\('/Users/eileenmurphy/ClaudeTCwork/What We\\\\\\\\'re For.pdf'\\); [print\\(p.extract_text\\(\\)\\) for p in r.pages]\")",
+      "Bash(pip3 install *)",
+      "Skill(artifact-design)",
+      "Skill(artifact-design:*)",
+      "Bash(python3 -c \"import docx; print\\('ok'\\)\")",
+      "Bash(python3 /private/tmp/claude-501/-Users-eileenmurphy-ClaudeTCwork/9005811f-0f68-4fea-a9b8-591732fae298/scratchpad/build_doc.py)",
+      "Bash(python3)",
+      "Bash(pandoc --version)",
+      "Bash(python3 -c \"import docx; print\\('python-docx ok'\\)\")",
+      "Bash(python3 /private/tmp/claude-501/-Users-eileenmurphy-ClaudeTCwork/01e2723f-a686-4560-9af3-4d5276d69ad7/scratchpad/build_doc.py)"
+    ]
+  }
+}
